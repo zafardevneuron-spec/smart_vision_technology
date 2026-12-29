@@ -1,26 +1,122 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Smart Vision Core Brand Colors + SAICOMM Architectural Contrast System */
+  --sv-navy-deep: #021622;
+  --sv-navy: #031e2e;
+  --sv-prussian: #003751;
+  --sv-prussian-light: #0a4c6b;
+  --sv-emerald: #42885d;
+  --sv-emerald-hover: #35724c;
+  --sv-emerald-bright: #66c289;
+  --sv-slate: #425c68;
+  --sv-ice: #f2f6f8;
+  --sv-ice-cta: #e9f3f7;
+  --sv-white: #ffffff;
+  --sv-text-primary: #f3f8fb;
+  --sv-text-muted: #adc3d1;
+  --sv-text-dim: #7997aa;
+  --sv-border-dark: rgba(159, 206, 232, 0.18);
+  --sv-border-strong: #194760;
+  --sv-border-light: #cfdce3;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-sv-navy-deep: var(--sv-navy-deep);
+  --color-sv-navy: var(--sv-navy);
+  --color-sv-prussian: var(--sv-prussian);
+  --color-sv-prussian-light: var(--sv-prussian-light);
+  --color-sv-emerald: var(--sv-emerald);
+  --color-sv-emerald-hover: var(--sv-emerald-hover);
+  --color-sv-emerald-bright: var(--sv-emerald-bright);
+  --color-sv-slate: var(--sv-slate);
+  --color-sv-ice: var(--sv-ice);
+  --color-sv-ice-cta: var(--sv-ice-cta);
+  --color-sv-text-primary: var(--sv-text-primary);
+  --color-sv-text-muted: var(--sv-text-muted);
+  --color-sv-text-dim: var(--sv-text-dim);
+  --font-display: var(--font-manrope);
+  --font-sans: var(--font-dm-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--sv-navy-deep);
+  color: var(--sv-text-primary);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--sv-navy-deep);
+  color: var(--sv-text-primary);
+  font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  selection-background-color: #42885d;
+}
+
+::selection {
+  background-color: #42885d;
+  color: #ffffff;
+}
+
+/* SAICOMM-inspired architectural container with generous outer gutters */
+.sv-container {
+  width: min(1360px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  .sv-container {
+    width: min(1360px, calc(100% - 88px));
+  }
+}
+
+@media (min-width: 1280px) {
+  .sv-container {
+    width: min(1380px, calc(100% - 112px));
+  }
+}
+
+/* Subtle architectural grid overlay for deep Prussian sections */
+.sv-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(159, 206, 232, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(159, 206, 232, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Editorial display typography tracking */
+.sv-heading-xl {
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.02;
+}
+
+.sv-heading-lg {
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 1.08;
+}
+
+.sv-heading-md {
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.14;
+}
+
+/* Compensate right-leaning oblique slant under tight display tracking */
+.sv-heading-xl em,
+.sv-heading-lg em,
+.sv-heading-md em {
+  padding-right: 0.11em;
+}
+
+.sv-eyebrow {
+  font-family: var(--font-dm-sans), sans-serif;
+  font-weight: 700;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
 }
