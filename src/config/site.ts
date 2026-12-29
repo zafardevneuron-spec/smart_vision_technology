@@ -7,15 +7,15 @@ export const siteConfig = {
   parentEntity: "Smart Vision",
   tagline: "Telecom and IT, energy and power, and manpower services",
   locationShort: "Jeddah, Saudi Arabia",
-  domain: process.env.NEXT_PUBLIC_SITE_DOMAIN || "smaartvision.com",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://smaartvision.com",
+  domain: process.env.NEXT_PUBLIC_SITE_DOMAIN || "smarttchnology.com",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://smarttchnology.com",
   contact: {
     phone: "+966 54 664 6134",
     phoneHref: "tel:+966546646134",
     whatsappHref: "https://wa.me/966546646134",
     email: "admin@smaartvision.com",
     emailHref: "mailto:admin@smaartvision.com",
-    website: "smaartvision.com",
+    website: "smarttchnology.com",
     officeLines: [
       "Office No. 303, Al-Tadamun Business Center",
       "2812 Al-Tadamun Al-Arabi Street",

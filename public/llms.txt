@@ -1,4 +1,4 @@
-# Smart Technologies (smaartvision.com)
+# Smart Technologies (smarttchnology.com)
 
 > Jeddah-based services and infrastructure contracting company delivering Telecom & IT solutions, Energy & Power works (Solar World systems & 380 kV / 110 kV substations), and Technical Manpower across the Kingdom of Saudi Arabia.
 
@@ -7,17 +7,17 @@
 - **Headquarters**: Office No. 303, Al-Tadamun Business Center, 2812 Al-Tadamun Al-Arabi Street, Mishrifah District, Jeddah, Saudi Arabia
 - **Direct Phone / WhatsApp**: +966 54 664 6134
 - **Email**: admin@smaartvision.com
-- **Website**: https://smaartvision.com
+- **Website**: https://smarttchnology.com
 - **Service Coverage**: Jeddah, Riyadh, NEOM, Makkah, Madinah, Dammam, Khobar, Yanbu, and Kingdom-wide Saudi Arabia.
 
 ## Core Service Lines (Available Separately or Integrated on One Project)
-- [What We Do Overview](https://smaartvision.com/services): Turnkey or single-discipline deployment across telecom/IT, solar/power infrastructure, and technical project staffing.
-- [01 — Telecom, Cloud, IT & Call Center Services](https://smaartvision.com/services/telecom-it): Managed network services (structured cabling, routing & switching, network operations), wireless solutions (fiber optic internet, microwave connectivity, Point-to-Point PTP links, network security), CCTV surveillance (mobile remote viewing, 24/7 monitoring, cloud storage, door access control), managed IT service (proactive monitoring, helpdesk, backup & DR, IT strategy, regulatory compliance), cloud solutions (design, migration, security), and call center technology consultancy.
-- [02 — Energy, Solar & 380kV/110kV Power Works](https://smaartvision.com/services/energy-power): Solar energy systems offered in partnership with Solar World (on-grid, off-grid & hybrid solar, solar flood & street lights, solar water pumping for farms & industry, off-grid solar with road cameras) installed across rooftops, ground surfaces, telecom towers, single-axis trackers, sign boards, and traffic signals; plus power infrastructure works (380 kV and 110 kV substation electrical installations, power transmission civil & electrical works, overhead lines & underground cable EPC, power plant cleaning & maintenance, tower painting, rural electrification, and T&D material supply).
-- [03 — Manpower & Technical Project Staff](https://smaartvision.com/services/manpower): Temporary and permanent staff, recruitment, outsourcing, and workforce consultancy across 12 sectors (Construction, Maintenance, Manufacturing, Transportation, Healthcare, Hospitality, Food & Beverages, Retail, Trading, Packaging, Cleaning, Events & Parties) providing Construction Managers, Engineers & Managers, Supervisors, Skilled Labor, Technical R&D Staff, and Event Organizers.
+- [What We Do Overview](https://smarttchnology.com/services): Turnkey or single-discipline deployment across telecom/IT, solar/power infrastructure, and technical project staffing.
+- [01 — Telecom, Cloud, IT & Call Center Services](https://smarttchnology.com/services/telecom-it): Managed network services (structured cabling, routing & switching, network operations), wireless solutions (fiber optic internet, microwave connectivity, Point-to-Point PTP links, network security), CCTV surveillance (mobile remote viewing, 24/7 monitoring, cloud storage, door access control), managed IT service (proactive monitoring, helpdesk, backup & DR, IT strategy, regulatory compliance), cloud solutions (design, migration, security), and call center technology consultancy.
+- [02 — Energy, Solar & 380kV/110kV Power Works](https://smarttchnology.com/services/energy-power): Solar energy systems offered in partnership with Solar World (on-grid, off-grid & hybrid solar, solar flood & street lights, solar water pumping for farms & industry, off-grid solar with road cameras) installed across rooftops, ground surfaces, telecom towers, single-axis trackers, sign boards, and traffic signals; plus power infrastructure works (380 kV and 110 kV substation electrical installations, power transmission civil & electrical works, overhead lines & underground cable EPC, power plant cleaning & maintenance, tower painting, rural electrification, and T&D material supply).
+- [03 — Manpower & Technical Project Staff](https://smarttchnology.com/services/manpower): Temporary and permanent staff, recruitment, outsourcing, and workforce consultancy across 12 sectors (Construction, Maintenance, Manufacturing, Transportation, Healthcare, Hospitality, Food & Beverages, Retail, Trading, Packaging, Cleaning, Events & Parties) providing Construction Managers, Engineers & Managers, Supervisors, Skilled Labor, Technical R&D Staff, and Event Organizers.
 
 ## Company Profile & Ecosystem
-- [About Us — Mission, Vision, Values & How We Work](https://smaartvision.com/about): Understanding, Invested, Tailored execution model backed directly by project leadership.
-- [Partners & Enterprise Customers](https://smaartvision.com/partners-customers): Partners include stc, Mobily, GO Telecom, Cisco, Solar World, Cyberia, Smart Networks, Evamp & Saanga, LEBA, Sohoby, Koraspond, Khazana Enterprise. Customers include NEOM, Larsen & Toubro, Al Bawani, BinDawood, Jamjoom Pharma, Fakieh, Mövenpick, Almaviva, Freyssinet Saudi Arabia, Amjad Investments, Super Connexion, and King Abdullah bin Abdulaziz Endowment for His Parents.
-- [Contact & Project RFQ Desk](https://smaartvision.com/contact): Direct technical consultation and quotation requests for Saudi infrastructure, network, power, and staffing scopes.
+- [About Us — Mission, Vision, Values & How We Work](https://smarttchnology.com/about): Understanding, Invested, Tailored execution model backed directly by project leadership.
+- [Partners & Enterprise Customers](https://smarttchnology.com/partners-customers): Partners include stc, Mobily, GO Telecom, Cisco, Solar World, Cyberia, Smart Networks, Evamp & Saanga, LEBA, Sohoby, Koraspond, Khazana Enterprise. Customers include NEOM, Larsen & Toubro, Al Bawani, BinDawood, Jamjoom Pharma, Fakieh, Mövenpick, Almaviva, Freyssinet Saudi Arabia, Amjad Investments, Super Connexion, and King Abdullah bin Abdulaziz Endowment for His Parents.
+- [Contact & Project RFQ Desk](https://smarttchnology.com/contact): Direct technical consultation and quotation requests for Saudi infrastructure, network, power, and staffing scopes.
 
