@@ -35,9 +35,17 @@ export function Footer() {
               <BrandLogo variant="dark" />
             </Link>
             <p className="max-w-sm text-[14.5px] leading-[1.8] text-[#9bb4c4]">
-              Jeddah-based services company delivering telecom and IT solutions,
-              energy and power infrastructure works, and skilled technical
-              manpower across Saudi Arabia.
+              Smart Technologies — a{" "}
+              <a
+                href="https://smaartvision.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-white underline underline-offset-4 hover:text-[#66c289]"
+              >
+                Smart Vision
+              </a>{" "}
+              company based in Jeddah, delivering telecom &amp; IT solutions,
+              energy &amp; power works, and skilled manpower across Saudi Arabia.
             </p>
 
             <address className="not-italic space-y-2.5 pt-1 text-[13.5px]">
@@ -224,16 +232,16 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Column 5: Company */}
+          {/* Column 5: Company & Governance */}
           <div className="lg:col-span-2 space-y-4">
-            <div className="sv-eyebrow text-[#66c289]">Company</div>
+            <div className="sv-eyebrow text-[#66c289]">Company &amp; Trust</div>
             <ul className="space-y-2.5 text-[13.5px]">
               <li>
                 <Link
                   href="/about"
                   className="hover:text-white hover:underline underline-offset-4"
                 >
-                  About Smart Technologies
+                  About Us
                 </Link>
               </li>
               <li>
@@ -257,7 +265,39 @@ export function Footer() {
                   href="/contact"
                   className="hover:text-white hover:underline underline-offset-4"
                 >
-                  Contact &amp; Jeddah Office
+                  Contact Us
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/privacy-policy"
+                  className="hover:text-white hover:underline underline-offset-4"
+                >
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/terms"
+                  className="hover:text-white hover:underline underline-offset-4"
+                >
+                  Terms of Service
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/editorial-policy"
+                  className="hover:text-white hover:underline underline-offset-4"
+                >
+                  Editorial Policy
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/html-sitemap"
+                  className="hover:text-white hover:underline underline-offset-4"
+                >
+                  HTML Sitemap
                 </Link>
               </li>
             </ul>
@@ -265,22 +305,25 @@ export function Footer() {
         </div>
       </div>
 
-      {/* Tier 3 — Legal, Motto & Domain Bar */}
+      {/* Tier 3 — Legal, Parent Entity & Domain Bar */}
       <div className="border-t border-[#194760] bg-[#01111b]">
         <div className="sv-container py-6 pb-20 md:pb-6 md:pr-80 flex flex-col sm:flex-row items-center justify-between gap-4 text-[12px] text-[#7997aa]">
           <div>
-            © 2026 Smart Technologies ({siteConfig.contact.website}). All rights
-            reserved.
+            © 2026 Smart Technologies — A Smart Vision (smaartvision.com)
+            Company. All rights reserved.
           </div>
           <div className="hidden md:block tracking-[0.16em] uppercase text-[10.5px] text-[#9bb4c4]">
             Understanding · Invested · Tailored
           </div>
-          <div className="flex items-center gap-6">
-            <Link href="/about" className="hover:text-white">
-              About
+          <div className="flex flex-wrap items-center gap-5">
+            <Link href="/privacy-policy" className="hover:text-white">
+              Privacy
             </Link>
-            <Link href="/services" className="hover:text-white">
-              Services
+            <Link href="/terms" className="hover:text-white">
+              Terms
+            </Link>
+            <Link href="/html-sitemap" className="hover:text-white">
+              Sitemap
             </Link>
             <Link href="/contact" className="hover:text-white">
               Contact

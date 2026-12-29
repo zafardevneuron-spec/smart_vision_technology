@@ -1,15 +1,29 @@
-import React from "react";
+"use client";
+
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, MessageSquare, Phone } from "lucide-react";
+import { ArrowUp, ArrowUpRight, MessageSquare, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
 /**
- * High-conversion Call & Lead Dock:
- * - Mobile (<md): Fixed bottom 3-action bar (1-Tap Call, WhatsApp Desk, Request Quote)
- *   engineered to maximize daily incoming calls and WhatsApp RFQs from mobile searchers.
- * - Desktop (>=md): Sleek bottom-right dual pill (Direct Phone Call + WhatsApp Jeddah Desk).
+ * High-conversion Call & Lead Dock + Back-to-Top Control:
+ * - Mobile (<md): Fixed bottom 3-action bar (1-Tap Call, WhatsApp Desk, Request Quote).
+ * - Desktop (>=md): Sleek bottom-right Back-to-Top button + Direct Phone Call + WhatsApp Desk.
  */
 export function ConversionDock() {
+  const [showTop, setShowTop] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > 420);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
     <>
       {/* Mobile Sticky Bottom Call & WhatsApp Bar */}
@@ -43,8 +57,18 @@ export function ConversionDock() {
         </Link>
       </div>
 
-      {/* Desktop Bottom-Right Dual Call & WhatsApp Conversion Bar */}
+      {/* Desktop Bottom-Right Back-to-Top + Dual Call & WhatsApp Conversion Bar */}
       <div className="fixed bottom-5 right-5 z-40 hidden md:flex items-center shadow-[0_16px_42px_rgba(2,22,34,0.5)]">
+        {showTop && (
+          <button
+            type="button"
+            onClick={scrollToTop}
+            aria-label="Back to top"
+            className="inline-flex h-11 w-11 items-center justify-center border border-white/20 border-r-0 bg-[#021622] text-[#adc3d1] transition-colors hover:bg-[#003751] hover:text-white"
+          >
+            <ArrowUp className="h-4 w-4" />
+          </button>
+        )}
         <a
           href={siteConfig.contact.phoneHref}
           aria-label={`Call Smart Technologies Jeddah at ${siteConfig.contact.phone}`}
@@ -67,4 +91,3 @@ export function ConversionDock() {
     </>
   );
 }
-

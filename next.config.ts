@@ -75,6 +75,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Legacy index.php -> Home
+      {
+        source: "/index.php",
+        destination: "/",
+        permanent: true,
+      },
       // Legacy smaartvision.com WordPress routes -> clean Smart Technologies routes
       {
         source: "/our-services",

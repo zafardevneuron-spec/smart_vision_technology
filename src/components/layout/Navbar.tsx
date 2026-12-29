@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
@@ -10,19 +10,74 @@ import {
   MapPin,
   Menu,
   Phone,
+  Search,
   X,
 } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { BrandLogo } from "@/components/brand/BrandLogo";
 
+const searchableIndex = [
+  {
+    title: "Telecom & IT Services — Networks, Fiber, Microwave PTP, CCTV",
+    category: "Service Line 01",
+    href: "/services/telecom-it",
+    keywords: "telecom network cabling fiber microwave ptp wireless cctv camera access",
+  },
+  {
+    title: "Managed IT, Cloud Solutions & Call Center Consultancy",
+    category: "Service Line 01",
+    href: "/services/telecom-it#managed-it",
+    keywords: "managed it helpdesk cloud migration security call center consultancy",
+  },
+  {
+    title: "Solar Energy Systems (Solar World Partnership)",
+    category: "Service Line 02",
+    href: "/services/energy-power#solar-solutions",
+    keywords: "solar world on-grid off-grid hybrid flood street lights pumping tower",
+  },
+  {
+    title: "380 kV & 110 kV Substations, Transmission Lines & Power EPC",
+    category: "Service Line 02",
+    href: "/services/energy-power#power-infrastructure",
+    keywords: "380 kv 110 substation transmission epc cables tower painting rural electrification",
+  },
+  {
+    title: "Manpower Supply, Engineers & 12 Staffed Sectors",
+    category: "Service Line 03",
+    href: "/services/manpower",
+    keywords: "manpower construction managers engineers supervisors skilled labor recruitment",
+  },
+  {
+    title: "Partners & Enterprise Customers (NEOM, stc, Cisco, L&T)",
+    category: "Ecosystem",
+    href: "/partners-customers",
+    keywords: "neom stc mobily cisco larsen toubro al bawani bindawood jamjoom movenpick",
+  },
+  {
+    title: "About Us — Who We Are, Mission, Vision & Values",
+    category: "Company",
+    href: "/about",
+    keywords: "about smart vision story mission vision values jeddah",
+  },
+  {
+    title: "Contact Jeddah Headquarters & Request Consultation",
+    category: "Contact",
+    href: "/contact",
+    keywords: "contact phone whatsapp email mishrifah jeddah rfq quote",
+  },
+];
+
 export function Navbar() {
   const pathname = usePathname();
   const [mobileMenuPath, setMobileMenuPath] = useState<string | null>(null);
   const [servicesMenuPath, setServicesMenuPath] = useState<string | null>(null);
+  const [searchOpenPath, setSearchOpenPath] = useState<string | null>(null);
+  const [searchQuery, setSearchQuery] = useState("");
   const [scrolled, setScrolled] = useState(false);
 
   const mobileOpen = mobileMenuPath === pathname;
   const servicesOpen = servicesMenuPath === pathname;
+  const searchOpen = searchOpenPath === pathname;
 
   const toggleMobile = () => {
     setMobileMenuPath((prev) => (prev === pathname ? null : pathname));
@@ -30,6 +85,21 @@ export function Navbar() {
 
   const openServices = () => setServicesMenuPath(pathname);
   const closeServices = () => setServicesMenuPath(null);
+  const toggleSearch = () => {
+    setSearchOpenPath((prev) => (prev === pathname ? null : pathname));
+    setSearchQuery("");
+  };
+
+  const filteredResults = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    if (!q) return searchableIndex.slice(0, 5);
+    return searchableIndex.filter(
+      (item) =>
+        item.title.toLowerCase().includes(q) ||
+        item.keywords.toLowerCase().includes(q) ||
+        item.category.toLowerCase().includes(q)
+    );
+  }, [searchQuery]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -47,7 +117,7 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full">
-      {/* Tier 1 — Dark Prussian Utility Bar (SAICOMM Enterprise Pacing) */}
+      {/* Tier 1 — Dark Prussian Utility Bar */}
       <div className="border-b border-[#153f59] bg-[#021622] text-[11px] text-[#adc3d1]">
         <div className="sv-container flex h-9 items-center justify-between gap-4">
           <div className="flex items-center gap-4 truncate">
@@ -86,7 +156,7 @@ export function Navbar() {
           scrolled ? "shadow-[0_12px_36px_rgba(2,22,34,0.14)]" : ""
         }`}
       >
-        <div className="sv-container flex h-[84px] items-center justify-between gap-6">
+        <div className="sv-container flex h-[84px] items-center justify-between gap-4">
           <Link
             href="/"
             aria-label="Smart Technologies Home"
@@ -129,7 +199,6 @@ export function Navbar() {
                       </Link>
                     </div>
 
-                    {/* Architectural Mega-Dropdown (0px radius, crisp 1px rules) */}
                     {servicesOpen && (
                       <div className="absolute left-0 top-full pt-3 w-[440px] z-50">
                         <div className="border border-[#003751]/20 bg-white shadow-[0_24px_64px_rgba(2,22,34,0.22)]">
@@ -193,8 +262,18 @@ export function Navbar() {
             })}
           </nav>
 
-          {/* Right CTA & Mobile Drawer Trigger */}
-          <div className="flex items-center gap-3">
+          {/* Right Search, CTA & Mobile Drawer Trigger */}
+          <div className="flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={toggleSearch}
+              aria-label="Search Smart Technologies services and pages"
+              aria-expanded={searchOpen}
+              className="inline-flex h-11 w-11 items-center justify-center border border-[#003751]/20 text-[#003751] transition-colors hover:bg-[#003751] hover:text-white"
+            >
+              {searchOpen ? <X className="h-4 w-4" /> : <Search className="h-4 w-4" />}
+            </button>
+
             <Link
               href="/contact"
               className="group hidden sm:inline-flex h-11 items-center gap-3 rounded-none border-2 border-[#42885d] bg-[#42885d] px-5 text-[11.5px] font-bold uppercase tracking-[0.14em] text-white transition-all duration-200 hover:border-[#003751] hover:bg-[#003751]"
@@ -214,6 +293,53 @@ export function Navbar() {
             </button>
           </div>
         </div>
+
+        {/* Built-In Architectural Site Search Panel */}
+        {searchOpen && (
+          <div
+            role="search"
+            aria-label="Site Search"
+            className="border-t border-[#cfdce3] bg-[#f2f6f8] py-5"
+          >
+            <div className="sv-container max-w-4xl">
+              <div className="flex items-center border border-[#003751]/30 bg-white px-4">
+                <Search className="h-4 w-4 text-[#42885d] shrink-0" />
+                <input
+                  type="search"
+                  autoFocus
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder="Search services (e.g. 380 kV, Solar World, CCTV, Manpower, NEOM)..."
+                  className="h-12 w-full bg-transparent px-3 text-[14px] text-[#021622] placeholder:text-[#7a929e] focus:outline-none"
+                />
+              </div>
+              <div className="mt-3 divide-y divide-[#d4e0e6] border border-[#cfdce3] bg-white">
+                {filteredResults.length > 0 ? (
+                  filteredResults.map((res) => (
+                    <Link
+                      key={res.href}
+                      href={res.href}
+                      className="flex items-center justify-between px-4 py-3 text-[13.5px] transition-colors hover:bg-[#003751] hover:text-white group"
+                    >
+                      <div>
+                        <span className="mr-3 font-mono text-[10px] font-bold uppercase text-[#42885d] group-hover:text-[#66c289]">
+                          {res.category}
+                        </span>
+                        <span className="font-semibold">{res.title}</span>
+                      </div>
+                      <ArrowUpRight className="h-4 w-4 shrink-0" />
+                    </Link>
+                  ))
+                ) : (
+                  <div className="px-4 py-3 text-[13px] text-[#425c68]">
+                    No matching service found. Try &quot;Solar&quot;, &quot;380 kV&quot;,
+                    &quot;CCTV&quot;, or &quot;Manpower&quot;.
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        )}
 
         {/* Mobile Architectural Drawer */}
         {mobileOpen && (
